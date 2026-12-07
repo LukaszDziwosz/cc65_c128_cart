@@ -11,7 +11,7 @@ The program boots in both 40- and 80-column modes.
 
 ---
 
-## 🛠️ Building & Running
+## Building & Running
 
 On macOS or Linux, simply run:
 
@@ -22,7 +22,7 @@ Windows users check Makefile comments and the same applies. You need to specify 
 
 This will launch VICE x128 with the correct cartridge image.
 
-## 💾 Cartridge Notes
+## Cartridge Notes
 	•	Builds are located in the build/ folder.
 	•	In VICE, use Cartridge Type: Generic and ID: Generic Function ROM.
 	•	Be sure to select Raw Image format — this .bin file is ready for EEPROM flashing.
@@ -30,7 +30,7 @@ This will launch VICE x128 with the correct cartridge image.
 
 ⸻
 
-## ↩️ Returning to BASIC
+## Returning to BASIC
 
 Returning from `main()` (or calling `exit()`) goes back to BASIC, as if the
 machine had booted without the cartridge: power-on banner, `READY.`, with an
@@ -44,7 +44,10 @@ How it works (thanks to Žarko Živanov's Magic Cartridge Generator C128 menu fo
 
 ⸻
 
-📂 Status
-	•	✅ Fully working in VICE (16KB and 32KB)
-	•	✅ Builds are 16384 or 32768 bytes, suitable for ROM burning
-	•	✅ Clean exit to BASIC (40 and 80 columns)
+Status
+	•	Fully working in VICE (16KB and 32KB)
+	•	Builds are 16384 or 32768 bytes, suitable for ROM burning
+	•	Clean exit to BASIC (40 and 80 columns)
+
+## Oscar64 version 
+https://github.com/LukaszDziwosz/Oscar64_C128_Cart_Template
